@@ -1,0 +1,6 @@
+{
+  "name": "BuildCraft Projects",
+  "description": "Book your slot for Basic Minor (₹450) and Major (₹750) projects across AI/ML, Full-Stack, Data Science, Cybersecurity, IoT, and Mobile Apps. Negotiable by domain with full guide and WhatsApp/email support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
